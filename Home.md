@@ -665,6 +665,8 @@ console.log(x, y); // 5 10
 
 ## ¿Qué hace el operador de extensión en JS?
 
+<img width="1536" height="1024" alt="deconstricion" src="https://github.com/user-attachments/assets/ada7334a-7a19-4432-abf3-6eb1405dbab3" />
+
 **Más información:** [Operador de propagación/rest en MDN](https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Operators/Spread_syntax)
 
 El operador de extensión (`...`) en JavaScript es una herramienta fundamental y moderna que permite manipular colecciones de datos (arreglos y objetos) de manera flexible y elegante. Aunque su sintaxis es la misma, su significado y comportamiento cambian según el contexto, y se divide en dos conceptos clave: **spread** (propagación) y **rest** (resto).
